@@ -4,28 +4,28 @@ using UnityEngine;
 
 public class Bullet : MonoBehaviour
 {
-    // Vari�veis
+    // Variáveis
     public Transform bulletPoint;// Ponto de origem
-    public GameObject bulletPrefab;// Proj�til 
+    public GameObject bulletPrefab;// Projétil 
     public float bulletSpeed;// Velocidade
 
     // Update is called once per frame
     void Update()
     {
-        // Checar se foi pressionado o bot�o esquerdo do mouse
+        // Checar se foi pressionado o botão esquerdo do mouse
         if(Input.GetKeyDown(KeyCode.Mouse0))
         {
-            // Instanciar a vari�vel "tiro" com o objeto bulletPrefab (projetil)
+            // Instanciar a variável "tiro" com o objeto bulletPrefab (projetil)
             var tiro = Instantiate(bulletPrefab);
 
             // Posicionar o disparo no ponto de origem
             tiro.transform.position = bulletPoint.position;
 
-            // Impulsionar o disparo usando velocidade e dire��o
+            // Impulsionar o disparo usando velocidade e direção
             tiro.GetComponent<Rigidbody>().velocity =
                 bulletPoint.forward * bulletSpeed;
 
-            // Destruir o tiro ap�s 5 segundos do disparo
+            // Destruir o tiro após 5 segundos do disparo
             Destroy(tiro, 5);
 
         }
