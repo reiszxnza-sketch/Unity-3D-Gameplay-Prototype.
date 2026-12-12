@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class SwitchCam : MonoBehaviour
 {
-    // Vari�veis
+    // Variáveis
     public Camera[] cameras;// Armazenar as cameras utilizadas
     public int numeroCameras;// Referencia a camera selecionada
     public int numeroMaximo;// Total de cameras utilizadas
@@ -14,16 +14,16 @@ public class SwitchCam : MonoBehaviour
     void Start()
     {
         numeroMaximo = cameras.Length;
-        numeroCameras = 1;// Referencia da c�mera selecionada
+        numeroCameras = 1;// Referencia da câmera selecionada
 
-        // Para cada c�mera identificada dentro do invent�rio
+        // Para cada câmera identificada dentro do inventário
         foreach(Camera obj in cameras)
         {
-            // Selecionar a c�mera e desativar
+            // Selecionar a câmera e desativar
             obj.gameObject.SetActive(false);
         }
 
-        // Usar o index dentro da array para ativar uma das c�meras
+        // Usar o index dentro da array para ativar uma das câmeras
         cameras[numeroCameras - 1].gameObject.SetActive(true);
     }
 
@@ -32,7 +32,7 @@ public class SwitchCam : MonoBehaviour
     {
         if (Input.GetKeyDown("q") && numeroCameras < numeroMaximo)
         {
-            numeroCameras++;// Add +1 na vari�vel
+            numeroCameras++;// Add +1 na variável
 
             foreach(Camera obj in cameras)
             {
