@@ -8,6 +8,8 @@
 
 This project explores character movement, camera control, jumping, projectiles, and collision responses. It was developed as part of my game development learning at BMS School of Technology and Creativity.
 
+> **Public portfolio scope:** This repository shares selected gameplay scripts and a project overview. It does **not** include the complete Unity project, scenes, third-party asset packs, or a playable build.
+
 ## Project overview
 
 | Item | Details |
