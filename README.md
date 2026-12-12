@@ -1,4 +1,8 @@
-# Superman64_3D
+<h1 align="center">Unity 3D Gameplay Prototype</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=6F89D8&center=true&vCenter=true&width=760&lines=Unity+3D+Gameplay+Prototype;Academic+Project+%7C+Unity+%26+C%23;Movement+%E2%86%92+Cameras+%E2%86%92+Projectiles" alt="Animated project title: Unity 3D Gameplay Prototype" />
+</p>
 
 **Academic project (BMS) — a 3D gameplay prototype built in Unity.**
 
@@ -39,7 +43,7 @@ This project explores character movement, camera control, jumping, projectiles, 
 This portfolio version shares the gameplay scripts and an explanation of the original project. The original Unity scene and third-party visual asset packs are not included here. **This repository alone is not a playable download.**
 
 ```text
-Superman64_3D/
+Unity-3D-Gameplay-Prototype/
 ├── README.md
 └── Scripts/
     ├── Bullet.cs
