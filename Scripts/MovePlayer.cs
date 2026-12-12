@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class MovePlayer : MonoBehaviour
 {
-    // Vari�veis
+    // Variáveis
     private Rigidbody controller;
     public Animator anim;
     public float speed;
@@ -45,11 +45,11 @@ public class MovePlayer : MonoBehaviour
 
     private void Mover()
     {
-        // Criar uma esfera no personagem para identificar o ch�o
+        // Criar uma esfera no personagem para identificar o chão
         var groundCheck = Physics.OverlapSphere(transform.position
             + collisionPosition, areaCollision, layer);
 
-        // Checar se est� identificando o ch�o
+        // Checar se está identificando o chão
         if(groundCheck.Length != 0)
         {
             x = Input.GetAxis("Horizontal");
@@ -70,7 +70,7 @@ public class MovePlayer : MonoBehaviour
         // Configurar o direcionador do personagem
         moveDirection = new Vector3(x, 0, y);
 
-        // Qual anima��o vai executar a partir da mov
+        // Qual animação vai executar a partir da mov
         if(x == 0 && y == 0)// Parado
         {
             anim.SetBool("varFrente", false);
@@ -88,7 +88,7 @@ public class MovePlayer : MonoBehaviour
             anim.SetBool("varDir", false);
         }
 
-        if(y < 0)// Atr�s
+        if(y < 0)// Atrás
         {
             speed = 2.0f;
             anim.SetBool("varFrente", false);
@@ -118,7 +118,7 @@ public class MovePlayer : MonoBehaviour
         // Configurar o direcionador com base no corpo do player
         moveDirection = transform.TransformDirection(moveDirection);
 
-        // Configurar a locomo��o do personagem
+        // Configurar a locomoção do personagem
         transform.position += moveDirection * speed * Time.deltaTime;
 
         if (isGrounded && Input.GetButton("Jump"))
