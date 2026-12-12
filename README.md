@@ -63,3 +63,6 @@ I practiced connecting player input to movement and animation, using Unity physi
 
 The original local project uses additional Unity assets and packages from third parties. They are excluded from this public code sample. This is an educational prototype; it is not presented as a finished game.
 
+## Repository limitation
+
+This public repository contains only selected base files and explanatory material. It does **not** include the complete Unity project, its original scene, third-party asset packs, or a playable build.
